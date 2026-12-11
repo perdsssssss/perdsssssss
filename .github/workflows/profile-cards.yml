@@ -1,0 +1,45 @@
+name: Update profile cards
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=perdsssssss&show_icons=true&theme=dark&bg_color=0d1117&title_color=800000&text_color=ffffff&icon_color=800000&border_color=800000&hide_border=false
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=perdsssssss&layout=compact&theme=dark&bg_color=0d1117&title_color=800000&text_color=ffffff&border_color=800000&hide_border=false
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Activity graph
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: perdsssssss
+          outputs: profile/activity.svg?color_snake=#ff6666&color_dots=#161b22,#4d0000,#800000,#b30000,#ff6666
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add profile/
+          git diff --staged --quiet || git commit -m "Update profile cards"
+          git push
