@@ -36,6 +36,13 @@ jobs:
           github_user_name: perdsssssss
           outputs: profile/activity.svg?color_snake=#ff6666&color_dots=#161b22,#4d0000,#800000,#b30000,#ff6666
 
+      - name: Trophies
+        uses: Erik-Donath/github-profile-trophy@feature/generate-svg
+        with:
+          username: perdsssssss
+          output_path: profile/trophy.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
