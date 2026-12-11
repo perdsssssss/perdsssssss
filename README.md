@@ -49,7 +49,7 @@
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=perdsssssss&show_icons=true&theme=dark&bg_color=0d1117&title_color=800000&text_color=ffffff&icon_color=800000&border_color=800000&hide_border=false" alt="GitHub Stats" width="400" />
+  <img src="./profile/stats.svg" alt="GitHub Stats" width="400" />
 </div>
 
 <div align="center">
@@ -57,11 +57,11 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=perdsssssss&layout=compact&theme=dark&bg_color=0d1117&title_color=800000&text_color=ffffff&border_color=800000&hide_border=false" alt="Top Languages" width="400" />
+  <img src="./profile/top-langs.svg" alt="Top Languages" width="400" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=perdsssssss&bg_color=0d1117&color=ffffff&line=800000&point=ff6666&area=true&hide_border=false&border_color=800000&theme=react-dark" alt="Activity Graph" width="800" />
+  <img src="./profile/activity.svg" alt="Activity Graph" width="800" />
 </div>
 
 ## 🏆 GitHub Achievements
