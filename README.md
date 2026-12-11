@@ -64,12 +64,6 @@
   <img src="./profile/activity.svg" alt="Activity Graph" width="800" />
 </div>
 
-## 🏆 GitHub Achievements
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=perdsssssss&theme=darkhub&no-frame=true&no-bg=false&margin-w=4&row=1"/>
-</div>
-
 ## 🤝 Let's Connect!
 
 <div align="center">
